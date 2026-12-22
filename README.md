@@ -5,3 +5,8 @@
 ## Запуск
 
 В каталоге проекта выполните `python main.py`.
+
+
+## Пример вывода
+
+`Git practice: Remote repositories`
